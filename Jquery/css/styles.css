@@ -53,12 +53,101 @@ header .main-nav li a {
  height: 700px;
  background-image:
  linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
- url("../img/hero-image.jpg");
+ url("../img/jQueryHero.png");
  background-repeat: no-repeat;
  background-size: cover;
  background-position: center;
 }
-
+#heroAnimate {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryAnimate.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroAppend {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryAppend.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroGetSet {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryGetSet.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroHide {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryHide.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroScroll {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryScroll.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroShow {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryShow.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroSlide {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQuerySlide.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroStop {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryStop.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
+#heroEvents {
+ width: 100%;
+ height: 700px;
+ background-image:
+ linear-gradient(to bottom, rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.4) 100%),
+ url("../img/jQueryEvents.png");
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center;
+}
 .container {
     max-width: 940px;
     margin: 0 auto;
